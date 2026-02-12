@@ -1,0 +1,46 @@
+/*
+We can centre align the Circle as wellxs
+*/
+div {
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#outer-div{
+ background: #ff0000;
+ width: 300px;
+ height: 300px;
+}
+
+#middle-outer-div{
+ background: #ffa500;
+ width: 250px;
+ height: 250px;
+}
+
+#middle-div{
+ background: #ffff00;
+ width: 200px;
+ height: 200px;
+}
+
+#middle-inner-div{
+ background: #008000;
+ width: 150px;
+ height: 150px;
+}
+
+#inner-outer-div{
+ background: #0000ff;
+ width: 100px;
+ height: 100px;
+}
+
+#inner-div {
+ background: #800080;
+ width: 50px;
+ height: 50px;
+}
+
